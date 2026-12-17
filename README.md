@@ -1,5 +1,9 @@
 # boost-x-daily-20261216-2000
 
+![make.fun](https://make.fun/badge/boost-x-daily-20261216-2000.svg)
+![rank](https://make.fun/badge/boost-x-daily-20261216-2000/Mahgal/boost-x-daily-20261216-2000/rank.svg)
+![reward](https://make.fun/badge/boost-x-daily-20261216-2000/Mahgal/boost-x-daily-20261216-2000/reward.svg)
+
 Entry for the make.fun bounty
 [boost-x-daily-20261216-2000](https://make.fun/bounty/boost-x-daily-20261216-2000):
 four quote posts by @Borjigin_Mahgal, each answering a different
